@@ -48,6 +48,14 @@
       peek: false,   // flip to true once the LogHunter repo is public
       desc: "Install failed at 97%? Sniffs through the log and points at the line that actually broke it. MSI logs first, any log eventually. AI assist optional — local, cloud, or none at all.",
       url: "https://github.com/SquirrelScripts/LogHunter"
+    },
+    {
+      name: "Envelope Printer",
+      lang: "Web · runs in your browser",
+      status: "live",
+      desc: "Word's envelope dialog is a maze. Paste a list or a spreadsheet, drag the address where you want it, print the whole batch. Logos welcome. Nothing gets uploaded; the nuts stay in your tree.",
+      url: "https://squirrelscripts.github.io/EnvelopePrint/",
+      cta: "Open it →"   // web tools open in place instead of on GitHub
     }
   ];
 </script>
@@ -337,7 +345,7 @@
         </div>
         <div class="desc">${r.desc}</div>
         <div class="lang mono">${r.lang}</div>
-        <div class="go">${!soon ? 'View on GitHub →' : (linked ? 'Peek at the build →' : soonLabel)}</div>`;
+        <div class="go">${!soon ? (r.cta || 'View on GitHub →') : (linked ? 'Peek at the build →' : soonLabel)}</div>`;
       gridEl.appendChild(el);
     });
   }

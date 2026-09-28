@@ -46,6 +46,9 @@ Higher value, different audience (AD / M365 admins), more maintenance, needs a d
 
 Bigger builds — full apps, not single scripts. Different shape, same trust story: rule 4 gets rewritten (an app is an install, not a download-and-run `.ps1`), but low friction still means no runtime to chase and no account to create before it does something useful. Everything else holds.
 
+### ✅ Shipped
+- **Envelope Printer** (web) — **free.** Print addresses on envelopes without fighting Word: paste a list or import a spreadsheet (Google Contacts and Outlook exports included), pick one of 16 standard sizes or a custom one, drag to place, logo optional, print the batch. A single HTML file served from its own repo, so it runs in the browser with nothing uploaded. Off-plan: built for the family first, shipped as a crowd-draw freebie for a wider audience than sysadmins. Preview, a plain-paper test sheet and an off-the-edge warning keep rule 1 honest.
+
 ### 🔨 In progress
 - **LogHunter** (.NET) — **free.** A generic log viewer and analyzer, opening with a focus on MSI installer logs — the 40,000-line `msiexec` dumps where the one line that matters is buried a thousand rows from the failure. Generic by design: MSI is the first target, not the limit.
 
@@ -65,6 +68,8 @@ Bigger builds — full apps, not single scripts. Different shape, same trust sto
 2. ~~Disk-Hog Finder~~ ✅
 3. ~~Network Repair Kit~~ ✅
 4. **LogHunter** 🔨 — first app, first thing in the workshop.
+
+Off the list: **Envelope Printer** ✅ shipped ahead of LogHunter as a small web freebie. It doesn't reorder anything above.
 
 Three solid, safe, Reddit-friendly tools — none needing a domain to test — before touching anything else. That's done, and LogHunter is the next build: a bigger swing than a script, but still free and still testable on one machine with no domain or tenant. The AD/M365 lane waits until the free stash has traction and there's a reason to build the paid module.
 
