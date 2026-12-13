@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sortallama: sort llamas, dodge the spit</title>
+<meta name="description" content="Sortallama is a silly llama-sorting puzzle game for iPhone by Squirrel Scripts LLC. 150 levels, Endless mode, outfits and no accounts.">
+<meta name="theme-color" content="#7fd3ff">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Sortallama">
+<meta property="og:description" content="Sort llamas. Dodge the spit. A silly puzzle game for iPhone.">
+<meta property="og:image" content="https://squirrelscripts.com/sortallama/icon-512.png">
+<meta property="og:url" content="https://squirrelscripts.com/sortallama/">
+<link rel="stylesheet" href="page.css">
+<!-- At launch, add Apple's Smart App Banner here:
+     <meta name="apple-itunes-app" content="app-id=6842206297"> -->
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img class="icon" src="icon-512.png" width="512" height="512" alt="Sortallama app icon: a pink llama with googly eyes">
+    <h1>Sortallama</h1>
+    <p class="tagline">Sort llamas. Dodge the spit.</p>
+    <p class="lead">Llamas are lining up for their haircuts, and every one of them is in the wrong lane. Drag each llama to the booth that matches its wool before it reaches the clippers, or get spat on.</p>
+    <a class="store soon" id="store" aria-disabled="true">Coming soon to the App Store</a>
+    <p class="store-note" id="store-note">Free on iPhone, with optional in-app purchases.</p>
+  </section>
+
+  <!-- Screenshots go here once the 1.0 set is shot (1320 x 2868 PNGs, shown
+       scaled down). Add one <img> per shot; the strip hides itself while empty. -->
+  <div class="shots" id="shots"></div>
+
+  <section class="features">
+    <h2>Easy to start, hard to master</h2>
+    <p>It starts simple: white llamas, black llamas, two lanes. Then somebody gets into the paint shed, then come tiny crias and absolute units, and then the signs start shuffling mid-level.</p>
+
+    <h2>150 levels across 10 worlds</h2>
+    <p>From No Prob-llama to the top of The Summit, each world ending in a boss. When you're done, Endless Herd sends wave after wave, a little faster each time.</p>
+
+    <h2>Dress up your llamas</h2>
+    <p>Earn wool as you play and spend it on hats, shades, bow ties, whole outfits and new llamas for your pen. New pieces show up with the seasons, plus 59 achievements to earn.</p>
+
+    <h2>For everyone</h2>
+    <p>No accounts and nothing to sign in to. It plays offline, the ads are set up for all ages, and they never interrupt a level.</p>
+  </section>
+
+  <nav class="links" aria-label="Sortallama help">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
+
+  <p class="maker">Sortallama is made by <a href="https://squirrelscripts.com">Squirrel Scripts LLC</a>.</p>
+</main>
+
+<script>
+  // The App Store listing. Leave LIVE false until Sortallama is actually on
+  // the App Store; flip it to true at launch and the button becomes a link.
+  // (apps.apple.com/app/id<Apple ID> is Apple's standard listing address.)
+  const APP_STORE_URL = 'https://apps.apple.com/app/id6842206297';
+  const LIVE = false;
+
+  if (LIVE) {
+    const old = document.getElementById('store');
+    const a = document.createElement('a');
+    a.className = 'store';
+    a.id = 'store';
+    a.href = APP_STORE_URL;
+    a.textContent = 'Get it on the App Store';
+    old.replaceWith(a);
+    document.getElementById('store-note').textContent = 'Free on iPhone, with optional in-app purchases.';
+  }
+</script>
+</body>
+</html>
